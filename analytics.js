@@ -1,5 +1,5 @@
 
-const GA_MEASUREMENT_ID = 'GTM-M49XNKRF';
+const GA_MEASUREMENT_ID = 'G-0VYNC7N5X5';
 const CONSENT_KEY = 'analytics-consent';
 
 const banner = document.getElementById('consent-banner');
