@@ -24,6 +24,7 @@ body {
     background: var(--background);
     font-family: Arial, Helvetica, sans-serif;
     color: var(--text);
+    flex-direction: column;
 }
 
 .card {
@@ -148,5 +149,121 @@ a:focus-visible {
 
     h1 {
         font-size: 1.6rem;
+    }
+}
+
+
+/* Footer */
+
+.site-footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.75rem;
+    margin-top: 2rem;
+    color: var(--muted, #a0a5b2);
+    font-size: 0.85rem;
+}
+
+.site-footer a,
+.site-footer button {
+    color: var(--muted, #a0a5b2);
+    text-decoration: none;
+}
+
+.site-footer a:hover,
+.site-footer button:hover {
+    color: var(--accent, #a78bfa);
+}
+
+.site-footer button {
+    width: auto;
+    padding: 0;
+    margin: 0;
+    background: none;
+    border: none;
+    font: inherit;
+    cursor: pointer;
+}
+
+/* Consent banner */
+
+.consent-banner {
+    position: fixed;
+    z-index: 1000;
+    bottom: 1rem;
+    left: 1rem;
+    right: 1rem;
+    max-width: 520px;
+    margin-left: auto;
+    padding: 1.5rem;
+    background: #1b1e26;
+    border: 1px solid #303541;
+    border-radius: 12px;
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.45);
+}
+
+.consent-banner[hidden] {
+    display: none;
+}
+
+.consent-content h2 {
+    margin: 0 0 0.75rem;
+    color: #f1f1f5;
+    font-size: 1.1rem;
+}
+
+.consent-content p {
+    margin: 0 0 1.25rem;
+    color: #a0a5b2;
+    font-size: 0.9rem;
+    line-height: 1.6;
+}
+
+.consent-content a {
+    color: #a78bfa;
+    text-decoration: none;
+}
+
+.consent-content a:hover {
+    text-decoration: underline;
+}
+
+.consent-actions {
+    display: flex;
+    gap: 0.75rem;
+}
+
+.consent-actions button {
+    flex: 1;
+    width: auto;
+    margin: 0;
+    padding: 0.75rem 1rem;
+    border-radius: 7px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.consent-actions .secondary-button {
+    color: #eee;
+    background: #303541;
+    border: 1px solid #454b59;
+}
+
+.consent-actions .secondary-button:hover {
+    background: #3a4050;
+}
+
+@media (max-width: 480px) {
+    .consent-banner {
+        bottom: 0.75rem;
+        left: 0.75rem;
+        right: 0.75rem;
+        padding: 1.25rem;
+    }
+
+    .consent-actions {
+        flex-direction: column;
     }
 }

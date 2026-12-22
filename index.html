@@ -26,6 +26,38 @@
 
         <div id="result" aria-live="polite"></div>
     </main>
+    <footer class="site-footer">
+        <a href="/privacy.html">Privacy Policy</a>
+        <span aria-hidden="true">·</span>
+        <button type="button" id="cookie-preferences">
+            Cookie Preferences
+        </button>
+    </footer>
+
+    <div id="consent-banner" class="consent-banner" role="dialog" aria-labelledby="consent-title"
+        aria-describedby="consent-description" hidden>
+        <div class="consent-content">
+            <h2 id="consent-title">Privacy preferences</h2>
+
+            <p id="consent-description">
+                We use Google Analytics to understand how visitors use this website.
+                Analytics is optional and will only run with your permission.
+                Read our <a href="/privacy.html">Privacy Policy</a>.
+            </p>
+
+            <div class="consent-actions">
+                <button type="button" id="accept-analytics">
+                    Accept Analytics
+                </button>
+
+                <button type="button" id="reject-analytics" class="secondary-button">
+                    Reject
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="/analytics.js"></script>
 
     <script src="script.js"></script>
 </body>

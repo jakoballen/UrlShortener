@@ -16,7 +16,8 @@ document.getElementById('shorten-form').addEventListener('submit', async (e) => 
         }
 
         const data = await response.json();
-
+        window.trackShortLinkCreated?.();
+        
         // Show short URL and copy button side by side
         resultEl.innerHTML = `
       <a href="${data.shortUrl}" target="_blank" rel="noopener" id="short-url">${data.shortUrl}</a>

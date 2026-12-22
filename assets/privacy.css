@@ -1,0 +1,41 @@
+body {
+    display: block;
+    min-height: 100vh;
+    padding: 1rem;
+    overflow: auto;
+}
+
+.privacy-card {
+    width: 100%;
+    max-width: 760px;
+    margin: 2rem auto;
+    padding: 2rem;
+    background: #1b1e26;
+    border: 1px solid #303541;
+    border-radius: 14px;
+    line-height: 1.7;
+}
+
+.privacy-card h1 {
+    margin-top: 0;
+    text-align: left;
+}
+
+.privacy-card h2 {
+    margin-top: 2rem;
+    font-size: 1.2rem;
+}
+
+.privacy-card p,
+.privacy-card li {
+    color: #a0a5b2;
+}
+
+.privacy-card a {
+    color: #a78bfa;
+}
+
+.privacy-card .updated {
+    color: #858b99;
+    font-size: 0.85rem;
+}
