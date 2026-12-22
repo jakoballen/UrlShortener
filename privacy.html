@@ -1,164 +1,161 @@
-
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="theme-color" content="#111318" />
-  <title>Privacy Policy | URL Shortener</title>
-  <link rel="stylesheet" href="assets/style.css" />
-  <link rel="stylesheet" href="assets/privacy.css" />
-  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#111318" />
+    <title>Privacy Policy | URL Shortener</title>
+    <link rel="stylesheet" href="assets/style.css" />
+    <link rel="stylesheet" href="assets/privacy.css" />
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
 </head>
 
 <body>
-  <main class="privacy-card">
-    <h1>Privacy Policy</h1>
-    <p class="updated">Last updated: December 22, 2026</p>
+    <main class="privacy-card">
+        <h1>Privacy Policy</h1>
+        <p class="updated">Last updated: December 22, 2026</p>
 
-    <p>
-      This Privacy Policy explains how the URL Shortener at ls.t-9.cc
-      collects, uses, and processes information when you use the service.
-    </p>
+        <p>
+            This Privacy Policy explains how the URL Shortener at ls.t-9.cc
+            collects, uses, and processes information when you use the service.
+        </p>
 
-    <h2>1. Information We Collect</h2>
+        <h2>1. Information We Collect</h2>
 
-    <p>
-      When you create a shortened URL, we collect and store the original
-      destination URL, its generated short code, the creation timestamp,
-      and the number of times the shortened link is accessed.
-    </p>
+        <p>
+            When you create a shortened URL, we collect and store the original
+            destination URL, its generated short code, the creation timestamp,
+            and the number of times the shortened link is accessed.
+        </p>
 
-    <p>
-      Shortened URLs are stored in Amazon DynamoDB and are configured to
-      expire after 14 days. Actual deletion by the database's expiration
-      process may take additional time.
-    </p>
+        <p>
+            Shortened URLs are stored in Amazon DynamoDB and are configured to
+            expire after 14 days. Actual deletion by the database's expiration
+            process may take additional time.
+        </p>
 
-    <h2>2. URL Safety Checks</h2>
+        <h2>2. URL Safety Checks</h2>
 
-    <p>
-      Submitted destination URLs are checked using the Google Safe Browsing
-      API before they are stored. The submitted URL is sent to Google for
-      reputation checking. URLs identified as unsafe are rejected.
-    </p>
+        <p>
+            Submitted destination URLs are checked using the Google Safe Browsing
+            API before they are stored. The submitted URL is sent to Google for
+            reputation checking. URLs identified as unsafe are rejected.
+        </p>
 
-    <h2>3. Google Analytics</h2>
+        <h2>3. Google Analytics</h2>
 
-    <p>
-      We use Google Analytics 4 to understand how visitors use this website.
-      Analytics is optional and is only enabled after you provide consent.
-    </p>
+        <p>
+            We use Google Analytics 4 to understand how visitors use this website.
+            Analytics is optional and is only enabled after you provide consent.
+        </p>
 
-    <p>
-      When enabled, Google Analytics may collect information such as browser
-      and device information, approximate location, page views, and website
-      interactions. Google may use cookies or similar technologies to
-      provide its analytics services.
-    </p>
+        <p>
+            When enabled, Google Analytics may collect information such as browser
+            and device information, approximate location, page views, and website
+            interactions. Google may use cookies or similar technologies to
+            provide its analytics services.
+        </p>
 
-    <p>
-      We use Analytics to measure general website usage and successful
-      short-link creation events. We do not intentionally send submitted
-      destination URLs or generated short codes to Google Analytics.
-    </p>
+        <p>
+            We use Analytics to measure general website usage and successful
+            short-link creation events. We do not intentionally send submitted
+            destination URLs or generated short codes to Google Analytics.
+        </p>
 
-    <p>
-      You can reject Analytics or change your preference at any time using
-      the Cookie Preferences control on the website.
-    </p>
+        <p>
+            You can reject Analytics or change your preference at any time using
+            the Cookie Preferences control on the website.
+        </p>
 
-    <h2>4. Third-Party Services</h2>
+        <h2>4. Third-Party Services</h2>
 
-    <p>
-      This service relies on third-party providers, including:
-    </p>
+        <p>
+            This service relies on third-party providers, including:
+        </p>
 
-    <ul>
-      <li>Netlify for website hosting and edge functions.</li>
-      <li>Amazon Web Services for API processing and database storage.</li>
-      <li>Google Safe Browsing for destination URL safety checks.</li>
-      <li>Google Analytics for optional website usage statistics.</li>
-    </ul>
+        <ul>
+            <li>Netlify for website hosting and edge functions.</li>
+            <li>Amazon Web Services for API processing and database storage.</li>
+            <li>Google Safe Browsing for destination URL safety checks.</li>
+            <li>Google Analytics for optional website usage statistics.</li>
+        </ul>
 
-    <p>
-      These providers may process technical information as necessary to
-      operate their services, subject to their own privacy policies.
-    </p>
+        <p>
+            These providers may process technical information as necessary to
+            operate their services, subject to their own privacy policies.
+        </p>
 
-    <h2>5. Cookies and Local Storage</h2>
+        <h2>5. Cookies and Local Storage</h2>
 
-    <p>
-      Google Analytics may use cookies when you consent to analytics.
-      We also use browser local storage to remember your Analytics
-      consent preference.
-    </p>
+        <p>
+            Google Analytics may use cookies when you consent to analytics.
+            We also use browser local storage to remember your Analytics
+            consent preference.
+        </p>
 
-    <p>
-      Rejecting Analytics prevents the Analytics script from loading.
-      You can change your preference at any time through Cookie Preferences.
-    </p>
+        <p>
+            Rejecting Analytics prevents the Analytics script from loading.
+            You can change your preference at any time through Cookie Preferences.
+        </p>
 
-    <h2>6. Data Retention</h2>
+        <h2>6. Data Retention</h2>
 
-    <p>
-      Shortened URL records are configured to expire after 14 days.
-      Analytics data is retained according to our Google Analytics
-      configuration and Google's applicable retention policies.
-    </p>
+        <p>
+            Shortened URL records are configured to expire after 14 days.
+            Analytics data is retained according to our Google Analytics
+            configuration and Google's applicable retention policies.
+        </p>
 
-    <h2>7. Your Choices</h2>
+        <h2>7. Your Choices</h2>
 
-    <p>
-      You may reject optional Analytics tracking or change your consent
-      preference at any time. You can also configure your browser to
-      clear local storage and cookies.
-    </p>
+        <p>
+            You may reject optional Analytics tracking or change your consent
+            preference at any time. You can also configure your browser to
+            clear local storage and cookies.
+        </p>
 
-    <h2>8. Contact</h2>
+        <h2>8. Contact</h2>
 
-    <p>
-      For questions about this Privacy Policy or the service, contact:
-      <a href="mailto:YOUR_EMAIL_ADDRESS">YOUR_EMAIL_ADDRESS</a>
-    </p>
+        <p>
+            For questions about this Privacy Policy or the service, contact:
+            <a href="mailto:jakob@jakoballen.dev">jakob@jakoballen.dev</a>
+        </p>
 
-  </main>
+    </main>
 
-  <footer class="site-footer">
-    <a href="/">Home</a>
-    <span aria-hidden="true">·</span>
-    <button type="button" id="cookie-preferences">
-      Cookie Preferences
-    </button>
-  </footer>
-
-  <div
-    id="consent-banner"
-    class="consent-banner"
-    role="dialog"
-    aria-labelledby="consent-title"
-    aria-describedby="consent-description"
-    hidden
-  >
-    <div class="consent-content">
-      <h2 id="consent-title">Privacy preferences</h2>
-      <p id="consent-description">
-        We use Google Analytics to understand how visitors use this website.
-        Analytics is optional and will only run with your permission.
-        Read our <a href="privacy.html">Privacy Policy</a>.
-      </p>
-
-      <div class="consent-actions">
-        <button type="button" id="accept-analytics">
-          Accept Analytics
+    <footer class="site-footer">
+        <a href="/">Home</a>
+        <span aria-hidden="true">·</span>
+        <button type="button" id="cookie-preferences">
+            Cookie Preferences
         </button>
-        <button type="button" id="reject-analytics" class="secondary-button">
-          Reject
-        </button>
-      </div>
+        <span aria-hidden="true">·</span>
+        <a href="https://github.com/jakoballen/UrlShortener">Source Code</a>
+    </footer>
+
+    <div id="consent-banner" class="consent-banner" role="dialog" aria-labelledby="consent-title"
+        aria-describedby="consent-description" hidden>
+        <div class="consent-content">
+            <h2 id="consent-title">Privacy preferences</h2>
+            <p id="consent-description">
+                We use Google Analytics to understand how visitors use this website.
+                Analytics is optional and will only run with your permission.
+                Read our <a href="privacy.html">Privacy Policy</a>.
+            </p>
+
+            <div class="consent-actions">
+                <button type="button" id="accept-analytics">
+                    Accept Analytics
+                </button>
+                <button type="button" id="reject-analytics" class="secondary-button">
+                    Reject
+                </button>
+            </div>
+        </div>
     </div>
-  </div>
 
-  <script src="analytics.js"></script>
+    <script src="analytics.js"></script>
 </body>
+
 </html>
