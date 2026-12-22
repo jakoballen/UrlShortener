@@ -1,191 +1,33 @@
-
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="theme-color" content="#111318" />
-  <title>Simple URL Shortener</title>
-
-  <style>
-    :root {
-      color-scheme: dark;
-      --background: #111318;
-      --surface: #1b1e26;
-      --surface-hover: #252936;
-      --border: #303541;
-      --text: #f1f1f5;
-      --muted: #a0a5b2;
-      --accent: #a78bfa;
-      --accent-hover: #8b6cf0;
-    }
-
-    * {
-      box-sizing: border-box;
-    }
-
-    body {
-      margin: 0;
-      min-height: 100vh;
-      padding: 1.5rem;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      background: var(--background);
-      font-family: Arial, Helvetica, sans-serif;
-      color: var(--text);
-    }
-
-    .card {
-      width: 100%;
-      max-width: 440px;
-      padding: 2.25rem;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      box-shadow: 0 12px 40px rgba(0, 0, 0, 0.25);
-    }
-
-    h1 {
-      margin: 0 0 0.6rem;
-      font-size: 1.8rem;
-      font-weight: 700;
-      letter-spacing: -0.04em;
-      text-align: center;
-    }
-
-    .subtitle {
-      margin: 0 0 2rem;
-      color: var(--muted);
-      font-size: 0.95rem;
-      line-height: 1.5;
-      text-align: center;
-    }
-
-    input,
-    button {
-      width: 100%;
-      padding: 0.85rem 1rem;
-      margin-bottom: 1rem;
-      border-radius: 8px;
-      font-size: 1rem;
-      font-family: inherit;
-    }
-
-    input {
-      color: var(--text);
-      background: #12151b;
-      border: 1px solid var(--border);
-      outline: none;
-      transition: border-color 0.2s ease;
-    }
-
-    input::placeholder {
-      color: #737987;
-    }
-
-    input:focus {
-      border-color: var(--accent);
-    }
-
-    button {
-      margin-bottom: 0;
-      color: #171321;
-      background: var(--accent);
-      border: none;
-      font-weight: 600;
-      cursor: pointer;
-      transition: background 0.2s ease, transform 0.2s ease;
-    }
-
-    button:hover {
-      background: var(--accent-hover);
-    }
-
-    button:active {
-      transform: scale(0.99);
-    }
-
-    button:focus-visible,
-    input:focus-visible,
-    a:focus-visible {
-      outline: 2px solid var(--accent);
-      outline-offset: 3px;
-    }
-
-    #result {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      flex-wrap: wrap;
-      gap: 0.6rem;
-      margin-top: 1.5rem;
-      color: var(--text);
-      font-weight: 600;
-      overflow-wrap: anywhere;
-    }
-
-    #short-url {
-      color: var(--accent);
-      text-decoration: none;
-      overflow-wrap: anywhere;
-    }
-
-    #short-url:hover {
-      text-decoration: underline;
-    }
-
-    #copy-btn {
-      width: auto;
-      margin: 0;
-      padding: 0.4rem 0.75rem;
-      color: var(--text);
-      background: var(--surface-hover);
-      border: 1px solid var(--border);
-      border-radius: 6px;
-      font-size: 0.85rem;
-      font-weight: 500;
-    }
-
-    #copy-btn:hover {
-      background: #343a49;
-    }
-
-    @media (max-width: 480px) {
-      .card {
-        padding: 1.75rem 1.25rem;
-      }
-
-      h1 {
-        font-size: 1.6rem;
-      }
-    }
-  </style>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#111318" />
+    <title>Simple URL Shortener</title>
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+    <link rel="stylesheet" href="assets/style.css">
 </head>
 
 <body>
-  <main class="card">
-    <h1>URL Shortener</h1>
-    <p class="subtitle">
-      Create simple, shareable links for your URLs.
-    </p>
+    <main class="card">
+        <h1>URL Shortener</h1>
+        <p class="subtitle">
+            Create simple, shareable links for your URLs.
+        </p>
 
-    <form id="shorten-form">
-      <input
-        id="longUrl"
-        name="url"
-        type="url"
-        placeholder="https://example.com/your-long-url"
-        aria-label="URL to shorten"
-        required
-      />
+        <form id="shorten-form">
+            <input id="longUrl" name="url" type="url" placeholder="https://example.com/your-long-url"
+                aria-label="URL to shorten" required />
 
-      <button type="submit">Shorten URL</button>
-    </form>
+            <button type="submit">Shorten URL</button>
+        </form>
 
-    <div id="result" aria-live="polite"></div>
-  </main>
+        <div id="result" aria-live="polite"></div>
+    </main>
 
-  <script src="script.js"></script>
+    <script src="script.js"></script>
 </body>
+
 </html>
