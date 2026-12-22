@@ -81,7 +81,7 @@ exports.handler = async (event) => {
     }
 
     return jsonResponse(200, {
-      shortUrl: `https://t-9.cc/${shortCode}`
+      shortUrl: `https://ls.t-9.cc/${shortCode}`
     });
 
   } catch {
